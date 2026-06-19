@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Screen Draw</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="canvas"></canvas>
+
+  <div id="toolbar">
+    <div id="drag-handle" title="Drag to move">⠿</div>
+
+    <div class="group">
+      <button id="btn-pen" class="tool-btn active" title="Pen (P)">Pen</button>
+      <button id="btn-eraser" class="tool-btn" title="Eraser (E)">Erase</button>
+    </div>
+
+    <div class="sep"></div>
+
+    <div class="group">
+      <button id="btn-undo" class="tool-btn" title="Undo (Ctrl+Z)">Undo</button>
+      <button id="btn-clear" class="tool-btn" title="Clear All (C)">Clear</button>
+    </div>
+
+    <div class="sep"></div>
+
+    <div class="group" id="color-swatches">
+      <div class="swatch active" data-color="#ff3b30" style="background:#ff3b30" title="Red"></div>
+      <div class="swatch" data-color="#ff9500" style="background:#ff9500" title="Orange"></div>
+      <div class="swatch" data-color="#ffcc00" style="background:#ffcc00" title="Yellow"></div>
+      <div class="swatch" data-color="#34c759" style="background:#34c759" title="Green"></div>
+      <div class="swatch" data-color="#007aff" style="background:#007aff" title="Blue"></div>
+      <div class="swatch" data-color="#ffffff" style="background:#ffffff" title="White"></div>
+      <div class="swatch" data-color="#000000" style="background:#000000" title="Black"></div>
+      <input type="color" id="color-picker" value="#ff3b30" title="Custom colour">
+    </div>
+
+    <div class="sep"></div>
+
+    <div class="size-control">
+      <span id="size-label">5px</span>
+      <input type="range" id="size-slider" min="1" max="50" value="5" title="Brush size">
+    </div>
+
+    <div class="sep"></div>
+
+    <button id="btn-mode" class="mode-btn" title="Toggle Drawing Mode (Space)">
+      <span id="mode-label">View</span>
+    </button>
+
+    <button id="btn-quit" class="quit-btn" title="Quit (Q)">✕</button>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "name": "screen-draw",
+  "version": "1.0.0",
+  "description": "Transparent screen drawing overlay",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^34.0.0"
+  }
+}
